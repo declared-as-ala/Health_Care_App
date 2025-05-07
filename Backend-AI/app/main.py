@@ -3,6 +3,8 @@ from app.routers import chat, plan_generator, diabetes,blood_pressure_router
 from fastapi.middleware.cors import CORSMiddleware
 
 
+import utils.transport
+import utils.session
 app = FastAPI(title="Medical Chat API")
 
 # Inclure les routeurs séparément
